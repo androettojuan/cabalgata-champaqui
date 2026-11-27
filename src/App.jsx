@@ -7,8 +7,6 @@ import {
   HiCheck,
   HiMinus,
   HiPlus,
-  HiSpeakerWave,
-  HiSpeakerXMark,
   HiPlay,
 } from "react-icons/hi2";
 import {
@@ -168,24 +166,12 @@ const Navbar = () => {
 
 /* ------------------------------------------------------------------ hero */
 
+// Video de portada: Pexels (licencia libre), id 39336231.
 const Hero = () => {
-  const ref = useRef(null);
-  const [muted, setMuted] = useState(true);
-
-  const toggleSound = () => {
-    const v = ref.current;
-    if (!v) return;
-    v.muted = !v.muted;
-    setMuted(v.muted);
-    if (!v.muted) v.play();
-  };
-
   return (
-    <section id="inicio" className="relative flex min-h-screen items-center justify-center overflow-hidden">
+    <section id="inicio" className="relative flex min-h-screen items-center justify-center overflow-hidden bg-bark">
       <video
-        ref={ref}
-        src="video/video-1.mp4"
-        poster="img/champaqui-1.jpg"
+        src="video/portada.mp4"
         autoPlay
         muted
         loop
@@ -215,13 +201,6 @@ const Hero = () => {
         </div>
       </div>
 
-      <button
-        onClick={toggleSound}
-        aria-label={muted ? "Activar sonido" : "Silenciar"}
-        className="absolute bottom-8 right-6 z-10 flex h-11 w-11 items-center justify-center rounded-full border border-ivory/40 bg-bark/30 text-xl text-ivory backdrop-blur transition hover:bg-ivory hover:text-bark"
-      >
-        {muted ? <HiSpeakerXMark /> : <HiSpeakerWave />}
-      </button>
       <a
         href="#travesia"
         aria-label="Ver más"
