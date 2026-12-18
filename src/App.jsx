@@ -202,21 +202,17 @@ const Navbar = () => {
 
 /* ------------------------------------------------------------------ hero */
 
-// Video de portada: Pexels (licencia libre), id 39336231.
 const Hero = () => {
   const { t } = useLang();
   return (
     <section id="inicio" className="relative flex min-h-screen items-center justify-center overflow-hidden bg-bark">
-      <video
-        src="video/portada.mp4"
-        poster="img/portada.jpg"
-        autoPlay
-        muted
-        loop
-        playsInline
-        className="absolute inset-0 h-full w-full object-cover"
+      <img
+        src="img/t/atardecer.jpg"
+        alt=""
+        fetchpriority="high"
+        className="absolute inset-0 h-full w-full object-cover object-bottom"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-bark/75 via-bark/35 to-bark/85" />
+      <div className="absolute inset-0 bg-gradient-to-b from-bark/80 via-bark/45 to-bark/30" />
 
       <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center px-6 pb-24 pt-24 text-center text-ivory">
         <p className="eyebrow mb-6 text-sand">{t.hero.eyebrow}</p>
@@ -310,12 +306,12 @@ const Intro = () => {
         </div>
         <div className="reveal relative">
           <img
-            src="img/champaqui-1.jpg"
+            src="img/t/mirador.jpg"
             alt=""
             className="aspect-[4/3] w-full rounded-3xl object-cover shadow-card"
           />
           <img
-            src="img/foto3.jpg"
+            src="img/t/arroyo.jpg"
             alt=""
             className="absolute -bottom-10 -left-6 hidden aspect-square w-48 rounded-2xl border-8 border-ivory object-cover shadow-card sm:block"
           />
@@ -398,6 +394,30 @@ const Itinerary = () => {
   );
 };
 
+/* --------------------------------------------------------------- lodges */
+
+const Lodges = () => {
+  const { t } = useLang();
+  return (
+    <section className="mx-auto max-w-7xl px-5 pt-24 sm:px-8 sm:pt-32">
+      <SectionTitle eyebrow={t.lodges.eyebrow} title={t.lodges.title}>
+        {t.lodges.text}
+      </SectionTitle>
+      <div className="grid gap-4 sm:grid-cols-3">
+        {["mesa", "puesto", "empanadas"].map((n) => (
+          <img
+            key={n}
+            src={`img/t/${n}.jpg`}
+            alt=""
+            loading="lazy"
+            className="reveal aspect-[4/5] w-full rounded-3xl object-cover shadow-soft"
+          />
+        ))}
+      </div>
+    </section>
+  );
+};
+
 /* ----------------------------------------------------------------- team */
 
 const Team = () => {
@@ -407,6 +427,12 @@ const Team = () => {
       <SectionTitle eyebrow={t.team.eyebrow} title={t.team.title}>
         {t.team.sub}
       </SectionTitle>
+      <img
+        src="img/t/baqueano.jpg"
+        alt=""
+        loading="lazy"
+        className="reveal mb-10 aspect-[16/9] w-full rounded-3xl object-cover shadow-card md:aspect-[21/9]"
+      />
       <div className="grid gap-6 lg:grid-cols-3">
         {t.team.people.map((p) => (
           <article key={p.name} className="reveal rounded-3xl bg-ivory p-8 shadow-soft ring-1 ring-sand/30">
@@ -432,7 +458,7 @@ const Herd = () => {
     <section className="bg-cream/60 px-5 py-24 sm:px-8 sm:py-32">
       <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-2">
         <img
-          src="img/foto6.jpg"
+          src="img/t/burros.jpg"
           alt=""
           loading="lazy"
           className="reveal aspect-[4/3] w-full rounded-3xl object-cover shadow-card"
@@ -801,6 +827,7 @@ export default function App() {
         <Trust />
         <Intro />
         <Itinerary />
+        <Lodges />
         <Team />
         <Herd />
         <Videos />

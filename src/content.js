@@ -29,16 +29,17 @@ export const site = {
   since: 2015,
   // Los nombres de los animales no se traducen.
   herdNames: ["Sofía", "Marengo", "Cristina", "Marcela", "Morena", "Muñeca", "Petaco", "Cuatrera"],
+  // Fotos: Carla Zárate y Natasha Zamecnik.
   videos: ["video/video-1.mp4", "video/video-2.mp4", "video/video-3.mp4"],
   gallery: [
+    "img/t/pampa-tropa.jpg",
+    "img/t/horizonte.jpg",
+    "img/t/capilla.jpg",
+    "img/t/paredones.jpg",
+    "img/t/flores.jpg",
+    "img/t/nubes.jpg",
+    "img/t/senda.jpg",
     "img/champaqui-1.jpg",
-    "img/foto1.jpg",
-    "img/foto2.jpg",
-    "img/foto3.jpg",
-    "img/foto4.jpg",
-    "img/foto5.jpg",
-    "img/foto6.jpg",
-    "img/foto7.jpg",
   ],
 };
 
@@ -134,6 +135,11 @@ export const content = {
           sleep: "—",
         },
       ],
+    },
+    lodges: {
+      eyebrow: "Los puestos",
+      title: "Cada noche, una casa en la montaña",
+      text: "Dormimos en puestos de familias serranas: camas sencillas, paredes de piedra y una mesa servida con comida casera al final de cada jornada.",
     },
     team: {
       eyebrow: "Quiénes somos",
@@ -359,6 +365,11 @@ export const content = {
         },
       ],
     },
+    lodges: {
+      eyebrow: "The outposts",
+      title: "Every night, a home in the mountains",
+      text: "We sleep in outposts run by mountain families: simple beds, stone walls and a table laid with home cooking at the end of each day.",
+    },
     team: {
       eyebrow: "Who we are",
       title: "Two neighbouring families, one mountain range",
@@ -582,6 +593,11 @@ export const content = {
           sleep: "—",
         },
       ],
+    },
+    lodges: {
+      eyebrow: "Les refuges",
+      title: "Chaque nuit, une maison dans la montagne",
+      text: "Nous dormons dans des refuges tenus par des familles de la sierra : des lits simples, des murs de pierre et une table garnie de cuisine maison à la fin de chaque journée.",
     },
     team: {
       eyebrow: "Qui sommes-nous",
