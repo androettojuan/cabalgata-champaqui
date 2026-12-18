@@ -403,8 +403,8 @@ const Lodges = () => {
       <SectionTitle eyebrow={t.lodges.eyebrow} title={t.lodges.title}>
         {t.lodges.text}
       </SectionTitle>
-      <div className="grid gap-4 sm:grid-cols-3">
-        {["mesa", "puesto", "empanadas"].map((n) => (
+      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+        {["puestera", "mesa", "puesto", "empanadas"].map((n) => (
           <img
             key={n}
             src={`img/t/${n}.jpg`}
@@ -491,7 +491,7 @@ const Herd = () => {
 
 /* --------------------------------------------------------------- videos */
 
-const VideoCard = ({ src, title }) => {
+const VideoCard = ({ src, title, wide = false }) => {
   const ref = useRef(null);
   const [playing, setPlaying] = useState(false);
 
@@ -515,7 +515,7 @@ const VideoCard = ({ src, title }) => {
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
         onClick={toggle}
-        className="aspect-[9/16] w-full cursor-pointer object-cover"
+        className={`w-full cursor-pointer object-cover ${wide ? "aspect-video" : "aspect-[9/16]"}`}
       />
       {!playing && (
         <button
@@ -540,6 +540,11 @@ const Videos = () => {
       <SectionTitle eyebrow={t.videos.eyebrow} title={t.videos.title} light>
         {t.videos.sub}
       </SectionTitle>
+      <div className="mx-auto mb-6 grid max-w-7xl gap-6 md:grid-cols-3">
+        {site.clips.map((src, i) => (
+          <VideoCard key={src} src={src} title={t.videos.clipTitles[i]} wide />
+        ))}
+      </div>
       <div className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-3">
         {site.videos.map((src, i) => (
           <VideoCard key={src} src={src} title={t.videos.titles[i]} />

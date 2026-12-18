@@ -30,6 +30,8 @@ export const site = {
   // Los nombres de los animales no se traducen.
   herdNames: ["Sofía", "Marengo", "Cristina", "Marcela", "Morena", "Muñeca", "Petaco", "Cuatrera"],
   // Fotos: Carla Zárate y Natasha Zamecnik.
+  // Clips horizontales del viaje al Champaquí (2021).
+  clips: ["video/rio.mp4", "video/fila.mp4", "video/carga.mp4"],
   videos: ["video/video-1.mp4", "video/video-2.mp4", "video/video-3.mp4"],
   gallery: [
     "img/t/pampa-tropa.jpg",
@@ -39,7 +41,7 @@ export const site = {
     "img/t/flores.jpg",
     "img/t/nubes.jpg",
     "img/t/senda.jpg",
-    "img/champaqui-1.jpg",
+    "img/t/tranquera.jpg",
   ],
 };
 
@@ -178,6 +180,7 @@ export const content = {
       eyebrow: "Con sonido",
       title: "Mirá cómo se vive",
       sub: "Tocá un video para escuchar los cascos, el viento y la sierra.",
+      clipTitles: ["El cruce del río", "La tropa en marcha", "Los cargueros"],
       titles: ["Por los senderos", "Entre las sierras", "La tropa"],
     },
     includes: {
@@ -407,6 +410,7 @@ export const content = {
       eyebrow: "Sound on",
       title: "See what it feels like",
       sub: "Tap a video to hear the hooves, the wind and the mountains.",
+      clipTitles: ["Crossing the river", "The herd on the move", "The pack animals"],
       titles: ["On the trail", "Into the sierras", "The herd"],
     },
     includes: {
@@ -636,6 +640,7 @@ export const content = {
       eyebrow: "Avec le son",
       title: "Regardez comment ça se vit",
       sub: "Touchez une vidéo pour entendre les sabots, le vent et la montagne.",
+      clipTitles: ["La traversée de la rivière", "La troupe en marche", "Les animaux de bât"],
       titles: ["Sur les sentiers", "Au cœur des sierras", "La troupe"],
     },
     includes: {
