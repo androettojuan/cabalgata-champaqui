@@ -306,7 +306,7 @@ const Intro = () => {
         </div>
         <div className="reveal relative">
           <img
-            src="img/t/mirador.jpg"
+            src="img/t/gaucho.jpg"
             alt=""
             className="aspect-[4/3] w-full rounded-3xl object-cover shadow-card"
           />
@@ -434,12 +434,14 @@ const Team = () => {
         className="reveal mb-10 aspect-[16/9] w-full rounded-3xl object-cover shadow-card md:aspect-[21/9]"
       />
       <div className="grid gap-6 lg:grid-cols-3">
-        {t.team.people.map((p) => (
+        {t.team.people.map((p, i) => (
           <article key={p.name} className="reveal rounded-3xl bg-ivory p-8 shadow-soft ring-1 ring-sand/30">
-            {/* Sin retratos todavía: va la inicial. Reemplazar por <img> cuando estén las fotos. */}
-            <div className="flex h-16 w-16 items-center justify-center rounded-full bg-bark font-display text-3xl text-cream">
-              {p.name[0]}
-            </div>
+            <img
+              src={site.teamPhotos[i]}
+              alt={p.name}
+              loading="lazy"
+              className="h-24 w-24 rounded-full object-cover shadow-soft ring-4 ring-cream"
+            />
             <h3 className="mt-6 text-2xl font-semibold text-bark">{p.name}</h3>
             <p className="eyebrow mt-2 text-brown">{p.role}</p>
             <p className="mt-4 leading-relaxed text-muted">{p.text}</p>

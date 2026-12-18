@@ -30,18 +30,24 @@ export const site = {
   // Los nombres de los animales no se traducen.
   herdNames: ["Sofía", "Marengo", "Cristina", "Marcela", "Morena", "Muñeca", "Petaco", "Cuatrera"],
   // Fotos: Carla Zárate y Natasha Zamecnik.
+  // Retratos, en el orden de team.people. El de Natasha es la estancia hasta tener su foto.
+  teamPhotos: ["img/equipo/walter.jpg", "img/equipo/carla.jpg", "img/equipo/vicus.jpg"],
   // Clips horizontales del viaje al Champaquí (2021).
   clips: ["video/rio.mp4", "video/fila.mp4", "video/carga.mp4"],
   videos: ["video/video-1.mp4", "video/video-2.mp4", "video/video-3.mp4"],
   gallery: [
     "img/t/pampa-tropa.jpg",
     "img/t/horizonte.jpg",
-    "img/t/capilla.jpg",
+    "img/t/sol.jpg",
     "img/t/paredones.jpg",
     "img/t/flores.jpg",
+    "img/t/pastos-dorados.jpg",
+    "img/t/vado.jpg",
+    "img/t/grupo-capilla.jpg",
+    "img/t/mirador.jpg",
     "img/t/nubes.jpg",
-    "img/t/senda.jpg",
     "img/t/tranquera.jpg",
+    "img/t/capilla.jpg",
   ],
 };
 
